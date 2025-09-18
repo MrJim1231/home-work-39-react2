@@ -1,4 +1,4 @@
-import type { UserInterface } from "../assets/types/User.interface";
+import type { UserInterface } from "../types/User.interface";
 
 const StatelessComponent = ({ users }: { users: UserInterface[] }) => {
   return (

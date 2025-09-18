@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import StatelessComponent from "./StatelessComponent";
-import type { UserInterface } from "../assets/types/User.interface";
+import type { UserInterface } from "../types/User.interface";
 
 const StatefulComponent = () => {
   const [users, setUsers] = useState<UserInterface[]>([]);
