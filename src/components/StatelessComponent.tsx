@@ -2,12 +2,15 @@ import type { UserInterface } from "../assets/types/User.interface";
 
 const StatelessComponent = ({ users }: { users: UserInterface[] }) => {
   return (
-    <ul>
+    <ul className="list-unstyled">
       {users.map(({ id, name, email }) => (
-        <li key={id}>
-          <h2>{name}</h2>
-          <p>{email}</p>
-          <hr />
+        <li key={id} className="mb-3">
+          <div className="card shadow-sm">
+            <div className="card-body">
+              <h5 className="card-title">{name}</h5>
+              <p className="card-text text-muted">{email}</p>
+            </div>
+          </div>
         </li>
       ))}
     </ul>

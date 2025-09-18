@@ -12,8 +12,8 @@ const StatefulComponent = () => {
   }, []);
 
   return (
-    <div>
-      <h1>Users list</h1>
+    <div className="container py-5">
+      <h1 className="text-center mb-4 text-primary">Users list</h1>
       <StatelessComponent users={users} />
     </div>
   );
